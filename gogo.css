@@ -1,0 +1,74 @@
+#h11{
+    color:rgb(15, 136, 201);
+}
+
+
+
+body {
+  background: radial-gradient(circle, rgb(252, 177, 16),rgb(241, 224, 165));
+}
+
+
+#h12{
+    color:green;
+}
+
+#titulo{
+    background-color: aliceblue;
+    width: 380px;
+    text-align: center;
+    font-family: Arial, Helvetica, sans-serif;
+    padding: 10px;
+    margin:auto;
+    font-weight: bold;
+    text-transform: uppercase;
+    border-radius: 100px;
+    border: 3px solid #312EBA;
+    cursor: pointer;
+}
+
+
+#parraf3{
+    width: 400px;
+    text-align: center;
+    border-radius: 110px;
+    border: 1px solid;
+    background-color: aliceblue;
+}
+
+#imagenes{
+    width: 250px;
+    height: auto;
+    border-radius: 100px;
+    border: 3px solid black;
+    
+}
+
+#imagen{
+    width: 255px;
+    height: auto;
+    border-radius: 90px;
+    border: 2px solid black;
+    
+}
+
+#logo{
+    width: 110px;
+    height: auto;
+}
+
+.botones{
+    width: 400px;
+    text-align: center;
+    border-radius: 110px;
+    border: 1px solid;
+    background-color: aliceblue;
+    font-weight: bold;
+    text-transform: uppercase;
+    cursor: pointer;
+}
+
+    .botones:hover{
+        background-color: azure;
+            color: black;
+    }
